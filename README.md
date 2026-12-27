@@ -1,16 +1,40 @@
-## Hi there 👋
+Hey, I'm Pavan Akkireddy 👋
 
-<!--
-**pavanakkireddy/pavanakkireddy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 AIML Engineering Student | 🛡️ Cybersecurity Enthusiast | 💻 Developer
 
-Here are some ideas to get you started:
+🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Currently pursuing B.Tech in Artificial Intelligence and Machine Learning.
+- 🛡️ Interested in Cybersecurity, Ethical Hacking and Artificial Intelligence.
+- 💡 Building practical projects to solve real-world problems.
+- 🌱 Continuously learning and improving my technical skills.
+- 🎯 Aspiring to build a career in Cybersecurity and AI.
+
+💻 Technical Interests
+
+- Cybersecurity
+- Artificial Intelligence & Machine Learning
+- Python Programming
+- Web Technologies
+- AI-powered Applications
+
+🚀 Featured Projects
+
+- TruthLens AI – AI-powered deepfake detection and authenticity verification.
+- AutoBookr – An application focused on simplifying booking experiences.
+- Government Scheme Finder – An AI-powered application to help users discover government schemes.
+
+🏆 Certifications & Activities
+
+- Cisco – Introduction to Cybersecurity
+- Cybersecurity learning and practical projects
+- Hackathon participant
+- Technical event volunteer
+
+🤝 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/pavan-akkireddy/
+
+---
+
+⭐ Always learning. Always building. Always improving.
