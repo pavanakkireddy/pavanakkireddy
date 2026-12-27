@@ -1,77 +1,40 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Pavan Akkireddy, AIML student and cybersecurity enthusiast" width="100%">
-</p>
+Hey, I'm Pavan Akkireddy 👋
 
-<p align="center">
-  <img src="https://img.shields.io/github/stars/pavanakkireddy?style=for-the-badge&label=STARS&color=000000&labelColor=000000" alt="Stars">
-  <img src="https://img.shields.io/github/forks/pavanakkireddy/pavanakkireddy?style=for-the-badge&label=FORKS&color=000000&labelColor=000000" alt="Profile repository forks">
-  <img src="https://img.shields.io/github/followers/pavanakkireddy?style=for-the-badge&label=FOLLOWERS&color=000000&labelColor=000000" alt="Followers">
-</p>
+🎓 AIML Engineering Student | 🛡️ Cybersecurity Enthusiast | 💻 Developer
 
-<h2 align="center">Know About Me</h2>
+🚀 About Me
 
-<img align="left" src="assets/brain.svg" width="170" alt="Ink illustration of a brain">
+- 🎓 Currently pursuing B.Tech in Artificial Intelligence and Machine Learning.
+- 🛡️ Interested in Cybersecurity, Ethical Hacking and Artificial Intelligence.
+- 💡 Building practical projects to solve real-world problems.
+- 🌱 Continuously learning and improving my technical skills.
+- 🎯 Aspiring to build a career in Cybersecurity and AI.
 
-<h3>Hey there! I'm Pavan</h3>
+💻 Technical Interests
 
-<p>
-I'm a <b>B.Tech Artificial Intelligence and Machine Learning</b> student from <b>Visakhapatnam, India</b>. My interests sit where AI meets security: cybersecurity, ethical hacking, artificial intelligence and machine learning. I enjoy building practical projects that solve real problems, and my goal is to become a <b>cybersecurity professional</b>.
-</p>
+- Cybersecurity
+- Artificial Intelligence & Machine Learning
+- Python Programming
+- Web Technologies
+- AI-powered Applications
 
-<br clear="both">
+🚀 Featured Projects
 
-<h2 align="center">Top Projects</h2>
+- TruthLens AI – AI-powered deepfake detection and authenticity verification.
+- AutoBookr – An application focused on simplifying booking experiences.
+- Government Scheme Finder – An AI-powered application to help users discover government schemes.
 
-<img align="right" src="assets/flame.svg" width="110" alt="Ink illustration of a flame">
+🏆 Certifications & Activities
 
-<h4><a href="https://github.com/pavanakkireddy/TruthLens-Ai"><img src="https://img.shields.io/badge/TRUTHLENS_AI-000000?style=for-the-badge&logo=github&logoColor=white" alt="TruthLens AI"></a></h4>
-
-AI-powered deepfake detection and authenticity verification. Built to detect manipulated media and support authenticity assessment.<br>
-<a href="https://github.com/pavanakkireddy/TruthLens-Ai"><b>View repository</b></a>
-
-<h4><img src="https://img.shields.io/badge/AUTOBOOKR-000000?style=for-the-badge&logo=github&logoColor=white" alt="AutoBookr"></h4>
-
-My startup project: an application focused on simplifying booking experiences.<br>
-<sub><code>Repository link: to be added</code></sub>
-<!-- AUTOBOOKR LINK PLACEHOLDER: replace the <sub> line above with
-<a href="PASTE_REPO_URL"><b>View repository</b></a> -->
-
-<h4><img src="https://img.shields.io/badge/GOVERNMENT_SCHEME_FINDER-000000?style=for-the-badge&logo=github&logoColor=white" alt="Government Scheme Finder"></h4>
-
-An AI-powered application that helps users discover relevant government schemes.<br>
-<sub><code>Repository link: to be added</code></sub>
-<!-- SCHEME FINDER LINK PLACEHOLDER: replace the <sub> line above with
-<a href="PASTE_REPO_URL"><b>View repository</b></a> -->
-
-<br clear="both">
-
-<h2 align="center">Certifications and Activities</h2>
-
-- Cisco: Introduction to Cybersecurity
+- Cisco – Introduction to Cybersecurity
+- Cybersecurity learning and practical projects
 - Hackathon participant
 - Technical event volunteer
 
-<h2 align="center">Connect With Me</h2>
+🤝 Connect With Me
 
-<p align="center">
-  <a href="https://github.com/pavanakkireddy"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/pavan-akkireddy/"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/EMAIL_TO_BE_ADDED-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email to be added">
-  <!-- EMAIL PLACEHOLDER: replace the Email image above with
-  <a href="mailto:PASTE_EMAIL"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a> -->
-</p>
+- LinkedIn: https://www.linkedin.com/in/pavan-akkireddy/
 
-> *"Code is never finished. It only becomes better over time."*
+---
 
-> *"Every commit is a small step towards building something meaningful."*
-
-<h2 align="center">GitHub Contributions</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pavanakkireddy&bg_color=0d1117&color=c9d1d9&line=ffffff&point=ffffff&area=true&area_color=8b949e&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution graph" width="100%">
-</p>
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=pavanakkireddy&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&ring_color=ffffff" alt="GitHub statistics" width="440">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=pavanakkireddy&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="Most used languages" width="330">
-</p>
+⭐ Always learning. Always building. Always improving.
